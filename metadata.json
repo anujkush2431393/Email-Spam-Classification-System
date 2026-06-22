@@ -1,0 +1,6 @@
+{
+  "name": "SpamShield AI",
+  "description": "Modern AI Spam Email Classifier built with React, Node.js, and Gemini API",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
